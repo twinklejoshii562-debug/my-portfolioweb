@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Twinkle Joshi | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Slide Left Animation CSS -->
+    <style>
+        /* Slide in from left animation */
+        @keyframes slideInLeft {
+            0% {
+                opacity: 0;
+                transform: translateX(-100px);
+            }
+            100% {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .slide-left {
+            opacity: 0; /* start hidden */
+            animation: slideInLeft 1s ease forwards; /* slide in when page loads */
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <h2 class="logo">Twinkle<span>joshi</span></h2>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="hero" id="home">
+            <h1>Hello, I'm <span>Twinkle joshi</span></h1>
+            <p>Software Intern</p>
+            <a href="#contact" class="btn">Hire Me</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container slide-left">
+            <h2>About Me</h2>
+            <p>
+                Hello! My name is Twinkle Joshi, and I am a B.Tech graduate in Computer Science. I completed my B.Tech with a CGPA of 6.8. I have always been interested in coding and technology, and I enjoy learning new programming languages.
+
+Currently, I am learning different programming languages and improving my skills in web development. I also like to work on projects to practice what I learn and create useful applications. Making projects helps me understand coding better and gives me real experience in solving problems.
+
+I am passionate about building modern and user-friendly websites. I enjoy challenges and always try to improve my knowledge. My goal is to become a skilled developer and build a future career in software development. I am excited to keep learning, coding, and creating more projects in the future.
+            </p>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2>My Projects</h2>
+            <div class="project-grid">
+
+                <div class="card">
+                    <h3>Portfolio Website</h3>
+                    <p>I created my personal portfolio website using HTML and CSS. It showcases my skills, projects, and contact information in a clean, modern, and responsive design suitable for all devices.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Calculator</h3>
+                    <p>I created a simple calculator using HTML, CSS, and JavaScript. It performs basic arithmetic operations like addition, subtraction, multiplication, and division with a clean and responsive design.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Student Record System</h3>
+                    <p>I created a Student Record System using MongoDB. It stores student details and course information, allowing easy management, updates, and queries in a simple, organized, and responsive database design.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2>Contact Me</h2>
+            <p>Email: twinklejoshii562@gmail.com</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Twinkle joshi | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
